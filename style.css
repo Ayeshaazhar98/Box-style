@@ -1,0 +1,32 @@
+.box {
+  border: 10px solid transparent;
+  border-image: url(border-image.png) 20 round;
+  background-color: lightgray;
+  width: 300px;
+  height: 400px;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+}
+
+p {
+
+  height: 100px;
+
+  overflow-y: scroll;
+  /* vertical scrollbar */
+  padding: 10px;
+}
+
+.price {
+  visibility: hidden;
+  /* by defult */
+}
+
+.box:hover .price {
+  visibility: visible;
+  /* on hover */
+  margin-left: 10px;
+}
